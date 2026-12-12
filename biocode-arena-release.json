@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "da35743a268531eafd0dc99c169f055d633ac3dd0234b739314db2cfa149b067",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T115026582287_readmapping_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-5.6-luna",
+    "prompt_sha256": "ebb4e9daffba90ff1962efd043aa10f9e12dcb5bd0ec9e16bd90240e3ad04034",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Kestrel Mapper"
+}
